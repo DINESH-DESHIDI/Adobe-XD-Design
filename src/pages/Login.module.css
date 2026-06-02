@@ -1,0 +1,41 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  padding: 24px 20px;
+  min-height: 100%;
+}
+.header {
+  padding-top: 4px;
+  flex-shrink: 0;
+  margin-bottom: 24px;
+}
+.hLight {
+  font-weight: 400;
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 16px;
+  line-height: 1.4;
+}
+.hBold {
+  font-weight: 800;
+  color: var(--text-dark);
+  display: block;
+  font-size: 22px;
+  margin-top: 4px;
+}
+.lead {
+  color: var(--text-muted);
+  margin-top: 8px;
+  margin-bottom: 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.form {
+  flex: 1;
+  padding-top: 0;
+}
+.actionRow {
+  padding-top: 16px;
+  flex-shrink: 0;
+  margin-top: 8px;
+}
